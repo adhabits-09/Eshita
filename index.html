@@ -42,12 +42,6 @@ section{padding:50px 0;position:relative;}
 .gradient-text{background:linear-gradient(135deg,var(--primary),var(--darkest));-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:800;font-family:'Playfair Display',serif;}
 .hero-text{max-width:600px;margin:0 auto 1.5rem;font-size:1.125rem;line-height:1.4;}
 .glow-border{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,var(--primary),var(--light)) border-box;}
-.feedback-viewport{overflow:hidden;margin:1.5rem 0;}
-.feedback-track{display:flex;gap:15px;width:max-content;animation:scrollLeft 30s linear infinite;}
-.feedback-track:hover{animation-play-state:paused;}
-@keyframes scrollLeft{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
-.feedback-item{flex-shrink:0;width:300px;border-radius:15px;overflow:hidden;box-shadow:var(--shadow);background:#000;}
-.feedback-item img{width:100%;height:auto;display:block;}
 .step-card{background:#fff;border-radius:15px;padding:1.5rem;box-shadow:var(--shadow);height:100%;}
 .step-number{width:50px;height:50px;background:linear-gradient(135deg,var(--primary),var(--light));color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;flex-shrink:0;}
 .accordion-item{border:none;border-radius:10px!important;margin-bottom:.75rem;box-shadow:var(--shadow);}
@@ -64,8 +58,8 @@ section{padding:50px 0;position:relative;}
 .soft-card{background:#fff;border-radius:15px;padding:1.5rem;box-shadow:var(--shadow);height:100%;}
 .soft-card .ic{font-size:2rem;line-height:1;}
 .disclaimer{background:#0B1F1A;color:#d9d2bf;font-size:.8rem;padding:1.25rem 0;text-align:center;}
-@media(max-width:768px){section{padding:40px 0;}.hero-section{padding:50px 0 30px;}.feedback-item{width:260px;}.wa-btn{width:100%;justify-content:center;}h1.display-3{font-size:2rem;}h2.display-5{font-size:1.5rem;}}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;}.feedback-track{animation:none!important;}}
+@media(max-width:768px){section{padding:40px 0;}.hero-section{padding:50px 0 30px;}.wa-btn{width:100%;justify-content:center;}h1.display-3{font-size:2rem;}h2.display-5{font-size:1.5rem;}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;}}
 /* luxury overrides */
 h1,h2{font-family:'Playfair Display',serif;}
 .hero-section{background:linear-gradient(135deg,#F7F2E8,#E9DBB8);}
@@ -172,33 +166,6 @@ h1,h2{font-family:'Playfair Display',serif;}
         <button class="wa-btn open-any" data-source="About Section">📲 Connect on WhatsApp</button>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- FEEDBACK IMAGES -->
-<section class="py-5" style="background:#fff;">
-  <div class="container">
-    <h2 class="text-center display-5 fw-bold mb-3" style="color:var(--primary);">✨ Student Feedback</h2>
-    <p class="text-center text-muted mb-4">Messages shared by individual students. Results vary from person to person.</p>
-    <div class="feedback-viewport">
-      <div class="feedback-track">
-        <div class="feedback-item"><img src="https://i.ibb.co/0pCfBdZ9/eshita-1.jpg" alt="Feedback 1" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/xNv4hpk/eshita-2.jpg" alt="Feedback 2" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/Q78CL1JX/eshita-3.jpg" alt="Feedback 3" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/qLSsY6KC/eshita-4.jpg" alt="Feedback 4" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/RptXGpMn/eshita-5.jpg" alt="Feedback 5" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/8n4D3WLj/eshita-6.jpg" alt="Feedback 6" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/PzgHNS9g/eshita.jpg" alt="Feedback 7" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/0pCfBdZ9/eshita-1.jpg" alt="Feedback 1" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/xNv4hpk/eshita-2.jpg" alt="Feedback 2" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/Q78CL1JX/eshita-3.jpg" alt="Feedback 3" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/qLSsY6KC/eshita-4.jpg" alt="Feedback 4" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/RptXGpMn/eshita-5.jpg" alt="Feedback 5" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/8n4D3WLj/eshita-6.jpg" alt="Feedback 6" loading="lazy"></div>
-        <div class="feedback-item"><img src="https://i.ibb.co/PzgHNS9g/eshita.jpg" alt="Feedback 7" loading="lazy"></div>
-      </div>
-    </div>
-    <div class="text-center mt-3"><button class="wa-btn open-any" data-source="Feedback Section">📲 Ask a Question on WhatsApp</button></div>
   </div>
 </section>
 
@@ -309,7 +276,6 @@ h1,h2{font-family:'Playfair Display',serif;}
         <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">What will I learn?</button></h2><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Digital skills such as social media management, content creation and digital marketing, taught on your smartphone.</div></div></div>
         <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">Do I need prior experience?</button></h2><div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">No. If you can use WhatsApp and Instagram, you can begin. Guidance is given step by step.</div></div></div>
         <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">How much time do I need?</button></h2><div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">It is flexible. You can learn in your free time, around your classes, assignments and exams.</div></div></div>
-        <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">Will I earn money?</button></h2><div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Earnings are not guaranteed. Results depend on your effort, skills and time, and they differ from person to person.</div></div></div>
         <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">What support is provided?</button></h2><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Direct WhatsApp guidance, a step-by-step roadmap, live learning sessions and a learner community. See the Support &amp; Guidance section above, and ask on WhatsApp for details.</div></div></div>
         <div class="accordion-item glow-border"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq6">Where can I get full program details?</button></h2><div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Message Eshita on WhatsApp and ask anything before you decide.</div></div></div>
       </div>
@@ -353,7 +319,7 @@ h1,h2{font-family:'Playfair Display',serif;}
 
 <footer class="disclaimer">
   <div class="container">
-    <p class="mb-1"><strong>Disclaimer:</strong> Earnings are not guaranteed. Results depend on your effort, skills and time, and vary from person to person. Feedback shown is from individual students.</p>
+    <p class="mb-1"><strong>Disclaimer:</strong> Learning outcomes depend on your effort, skills and time, and vary from person to person.</p>
     <p class="mb-0">This site is not part of Facebook/Meta or endorsed by Meta Platforms, Inc.</p>
   </div>
 </footer>
